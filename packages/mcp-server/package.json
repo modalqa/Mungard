@@ -16,5 +16,5 @@
   "scripts": {
     "build": "tsc -b"
   },
-  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.2", "@mungard/core": "0.1.0", "zod": "^4.6.7" }
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.3", "@mungard/core": "0.1.0", "zod": "^4.6.7" }
 }
