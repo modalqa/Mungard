@@ -16,5 +16,5 @@
   "scripts": {
     "build": "tsc -b"
   },
-  "dependencies": { "@mungard/findings": "0.1.0", "@mungard/policy-engine": "0.1.0", "@modelcontextprotocol/sdk": "^1.32.2", "yaml": "^2.9.1", "zod": "^4.6.7" }
+  "dependencies": { "@mungard/findings": "0.1.0", "@mungard/policy-engine": "0.1.0", "@modelcontextprotocol/sdk": "^1.32.3", "yaml": "^2.9.1", "zod": "^4.6.7" }
 }
